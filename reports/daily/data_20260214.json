@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-02-14T14:20:04.950729",
+  "n_passages": 3,
+  "results": [
+    {
+      "name": "Gamma-7",
+      "final": 90.6,
+      "base": 83.7,
+      "separated": {
+        "static_risk": 7.1,
+        "dynamic_stress": 9.4,
+        "dominant": "DYNAMIC"
+      },
+      "confidence": {
+        "uncertainty": 3.7,
+        "level": "HIGH"
+      },
+      "data": {
+        "name": "Gamma-7",
+        "location": "Vikos Gorge",
+        "V": 2.8,
+        "L": 3.2,
+        "F": 0.087,
+        "Q": 0.15,
+        "CO2": 850,
+        "cdz": 0.09
+      }
+    },
+    {
+      "name": "Settore Levante",
+      "final": 37.0,
+      "base": 0,
+      "separated": {
+        "static_risk": 50.8,
+        "dynamic_stress": 50.5,
+        "dominant": "STATIC"
+      },
+      "confidence": {
+        "uncertainty": 0.8,
+        "level": "HIGH"
+      },
+      "data": {
+        "name": "Settore Levante",
+        "location": "Frasassi",
+        "V": 4.2,
+        "L": 4.9,
+        "F": 0.082,
+        "Q": 2.5,
+        "CO2": 2100,
+        "cdz": 0.63
+      }
+    },
+    {
+      "name": "Principal",
+      "final": 79.0,
+      "base": 84.75,
+      "separated": {
+        "static_risk": 5.9,
+        "dynamic_stress": 10.9,
+        "dominant": "DYNAMIC"
+      },
+      "confidence": {
+        "uncertainty": 2.6,
+        "level": "HIGH"
+      },
+      "data": {
+        "name": "Principal",
+        "location": "Ojo Guarena",
+        "V": 2.4,
+        "L": 3.1,
+        "F": 0.098,
+        "Q": 0.1,
+        "CO2": 700,
+        "cdz": 0.21
+      }
+    }
+  ],
+  "mrdi": 55.5,
+  "status": "CRITICAL - Immediate action required"
+}

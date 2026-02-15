@@ -1,0 +1,55 @@
+======================================================================
+📋 DAILY REPORT - 2026-02-14
+CAVORA Cave Passage Stability Analysis System
+======================================================================
+
+📊 TODAY'S STATISTICS:
+----------------------------------------
+Passages Analyzed: 3
+Average Stability: 69.0/100
+
+Risk Distribution:
+  ⚫ CRITICAL (0-19): 0
+  🔴 HIGH RISK (20-39): 1
+  🟠 UNSTABLE (40-59): 0
+  🟡 CAUTION (60-79): 1
+  🟢 STABLE (80-100): 1
+
+📋 DETAILED PASSAGE ANALYSIS:
+----------------------------------------
+
+--- Passage 1: Gamma-7 ---
+  Location: Vikos Gorge
+  V: 2.80 m
+  L: 3.20 m
+  F: 0.087 mm
+  Q: 0.15 m³/s
+  CO2: 850 ppm
+  Stability Score: 91.0/100
+  CDZ Proximity: 9.0%
+  Status: STABLE
+  Recommended Action: Normal survey
+
+--- Passage 2: Settore Levante ---
+  Location: Frasassi
+  V: 4.20 m
+  L: 4.90 m
+  F: 0.082 mm
+  Q: 2.50 m³/s
+  CO2: 2100 ppm
+  Stability Score: 37.0/100
+  CDZ Proximity: 63.0%
+  Status: HIGH RISK
+  Recommended Action: Prepare evacuation
+
+--- Passage 3: Principal ---
+  Location: Ojo Guareña
+  V: 2.40 m
+  L: 3.10 m
+  F: 0.098 mm
+  Q: 0.10 m³/s
+  CO2: 700 ppm
+  Stability Score: 79.0/100
+  CDZ Proximity: 21.0%
+  Status: CAUTION
+  Recommended Action: Enhanced monitoring

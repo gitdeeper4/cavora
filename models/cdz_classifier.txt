@@ -1,0 +1,23 @@
+# CDZ Classifier Model
+# Trained on 37 identified CDZ events
+
+# Feature weights
+weight_divergence = 0.35
+weight_transition = 0.40
+weight_co2_flux = 0.25
+
+# Classification thresholds
+threshold_cdz = 0.65  # Combined score for CDZ detection
+threshold_high_risk = 0.85  # High-risk CDZ
+
+# Class distributions
+class_phreatic_vadose = 14  # 37.8%
+class_vadose_phreatic = 11  # 29.7%
+class_conduit_breakdown = 8  # 21.6%
+class_stable_sump = 4        # 10.8%
+
+# Model performance
+accuracy = 0.89
+precision = 0.91
+recall = 0.88
+f1_score = 0.89

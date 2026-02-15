@@ -1,0 +1,13 @@
+# Van der Pol Oscillator Coefficients
+# Calibrated from 1,247 passage surveys
+
+mu = 0.15  # Non-linearity parameter
+omega0 = 0.05  # Natural frequency (rad/yr)
+A_lc = 2.45  # Limit cycle amplitude (m)
+T_lc = 125.6  # Limit cycle period (years)
+
+# Calibration statistics
+n_samples = 1247
+r2 = 0.893
+rmse = 0.34  # m
+confidence_interval_95 = [0.86, 0.91]

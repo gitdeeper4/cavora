@@ -1,0 +1,61 @@
+# Netlify configuration for CAVORA
+
+[build]
+  base = "/"
+  publish = "/"
+  command = "echo 'Static site - no build required'"
+
+[build.environment]
+  PYTHON_VERSION = "3.9"
+
+[dev]
+  command = "npx netlify dev"
+  port = 8888
+  functionsPort = 9999
+
+# Functions settings
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[functions."get-cave-passages"]
+  included_files = []
+  external_node_modules = ["@supabase/supabase-js"]
+
+[functions."get-stats"]
+  included_files = []
+  external_node_modules = ["@supabase/supabase-js"]
+
+[functions."get-alerts"]
+  included_files = []
+  external_node_modules = ["@supabase/supabase-js"]
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Headers for security
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Cache static assets
+[[headers]]
+  for = "/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Plugins
+[[plugins]]
+  package = "netlify-plugin-cache"

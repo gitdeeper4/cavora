@@ -1,0 +1,54 @@
+{
+  "date": "2026-02-14",
+  "timestamp": "2026-02-14 12:59:44",
+  "passages": [
+    {
+      "name": "Gamma-7",
+      "location": "Vikos Gorge",
+      "V": 2.8,
+      "L": 3.2,
+      "F": 0.087,
+      "Q": 0.15,
+      "CO2": 850,
+      "stability": 91.0,
+      "cdz": 0.09,
+      "status": "STABLE",
+      "action": "Normal survey"
+    },
+    {
+      "name": "Settore Levante",
+      "location": "Frasassi",
+      "V": 4.2,
+      "L": 4.9,
+      "F": 0.082,
+      "Q": 2.5,
+      "CO2": 2100,
+      "stability": 37.0,
+      "cdz": 0.63,
+      "status": "HIGH RISK",
+      "action": "Prepare evacuation"
+    },
+    {
+      "name": "Principal",
+      "location": "Ojo Guare\u00f1a",
+      "V": 2.4,
+      "L": 3.1,
+      "F": 0.098,
+      "Q": 0.1,
+      "CO2": 700,
+      "stability": 79.0,
+      "cdz": 0.21,
+      "status": "CAUTION",
+      "action": "Enhanced monitoring"
+    }
+  ],
+  "summary": {
+    "total": 3,
+    "avg_stability": 69.0,
+    "critical": 0,
+    "high_risk": 1,
+    "unstable": 0,
+    "caution": 1,
+    "stable": 1
+  }
+}

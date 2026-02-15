@@ -1,0 +1,49 @@
+# Include documentation
+include README.md
+include LICENSE
+include CHANGELOG.md
+include AUTHORS.md
+include CONTRIBUTING.md
+include CITATION.cff
+
+# Include field protocols
+include field_protocols/*.md
+
+# Include case studies
+include case_studies/*/*.md
+include case_studies/*/*.csv
+include case_studies/*/*.json
+
+# Include data files
+include data/validation/*.csv
+include data/validation/*.geojson
+
+# Include configuration
+include config/*.yaml
+
+# Include Docker files
+include docker/Dockerfile
+include docker/docker-compose.yml
+include docker/entrypoint.sh
+
+# Include scripts
+include scripts/*.py
+
+# Include examples
+include examples/*.py
+
+# Exclude development files
+exclude .gitignore
+exclude .gitlab-ci.yml
+exclude .pre-commit-config.yaml
+exclude .coveragerc
+
+# Exclude tests
+recursive-exclude tests *
+
+# Exclude notebooks
+recursive-exclude notebooks *
+
+# Exclude virtual environment
+global-exclude __pycache__
+global-exclude *.pyc

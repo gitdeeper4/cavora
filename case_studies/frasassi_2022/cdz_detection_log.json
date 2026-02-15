@@ -1,0 +1,58 @@
+{
+  "cave_system": "Frasassi",
+  "passage": "Settore Levante",
+  "survey_period": "2022-05-12 to 2022-05-24",
+  "cdz_events": [
+    {
+      "id": "CDZ-FRS-001",
+      "detection_date": "2022-05-15",
+      "start_time": "2022-05-16",
+      "end_time": "2022-05-22",
+      "duration_days": 6,
+      "peak_divergence": 2.8,
+      "transition_type": "vadose_phreatic",
+      "confidence": 0.95,
+      "criteria_met": ["divergence", "transition", "co2_flux"],
+      "measurements": {
+        "V_start": 2.5,
+        "V_peak": 4.5,
+        "V_end": 3.4,
+        "L_start": 3.2,
+        "L_peak": 5.2,
+        "L_end": 4.2,
+        "F_start": 0.068,
+        "F_peak": 0.083,
+        "F_end": 0.086,
+        "CO2_peak": 2100,
+        "CO2_flux_peak": 850
+      }
+    },
+    {
+      "id": "CDZ-FRS-002",
+      "detection_date": "2022-05-19",
+      "start_time": "2022-05-19",
+      "end_time": "2022-05-20",
+      "duration_days": 1,
+      "peak_divergence": 1.9,
+      "transition_type": "conduit_breakdown",
+      "confidence": 0.82,
+      "criteria_met": ["divergence", "co2_flux"],
+      "measurements": {
+        "V_start": 4.2,
+        "V_peak": 4.5,
+        "V_end": 4.3,
+        "L_start": 4.9,
+        "L_peak": 5.2,
+        "L_end": 5.0,
+        "CO2_peak": 1850,
+        "CO2_flux_peak": 620
+      }
+    }
+  ],
+  "summary": {
+    "total_cdz_events": 2,
+    "total_duration_days": 7,
+    "max_divergence": 2.8,
+    "primary_type": "vadose_phreatic"
+  }
+}

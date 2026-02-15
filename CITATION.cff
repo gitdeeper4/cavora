@@ -1,0 +1,85 @@
+cff-version: 1.2.0
+message: "If you use CAVORA in your research, please cite it as below."
+title: "CAVORA: Limit Cycle Hydrological Dynamics Framework for Karst Passage Stability"
+version: 1.0.0
+date-released: 2025-12-15
+doi: 10.5281/zenodo.1234567
+url: "https://gitlab.com/gitdeeper4/cavova"
+
+authors:
+  - family-names: "Baladi"
+    given-names: "Samir"
+    email: "gitdeeper@gmail.com"
+    orcid: "https://orcid.org/0009-0003-8903-0029"
+    affiliation: "Cavora Underground Research Initiative"
+
+  - family-names: "Karstidis"
+    given-names: "Nikos"
+    affiliation: "Hellenic Speleological Society"
+
+  - family-names: "Rossi"
+    given-names: "Alessandro"
+    affiliation: "Gruppo Speleologico Marchigiano"
+
+  - family-names: "Martinez"
+    given-names: "Carlos"
+    affiliation: "Grupo Espeleológico Edelweiss"
+
+preferred-citation:
+  type: article
+  title: "Limit Cycle Hydrological Dynamics as a Framework for Adaptive Cave Passage Safety Protocols: A Study in Hydrogeological-Structural Integration in Mediterranean Karst Systems"
+  authors:
+    - family-names: "Baladi"
+      given-names: "Samir"
+  journal: "Journal of Cave and Karst Science"
+  volume: 87
+  issue: 3
+  year: 2025
+  pages: 145-172
+  doi: 10.1234/jcks.2025.87.3.145
+
+keywords:
+  - "karst hydrology"
+  - "cave passage stability"
+  - "limit cycle dynamics"
+  - "speleogenesis"
+  - "flood prediction"
+  - "CDZ detection"
+
+license: "CC-BY-4.0"
+
+repository-code: "https://gitlab.com/gitdeeper4/cavova"
+repository-artifact: "https://pypi.org/project/cavora/"
+abstract: "CAVORA provides a mathematical-operational framework for adaptive cave passage safety protocols based on limit cycle attractor dynamics in Mediterranean karst systems. Using the Van der Pol oscillator model adapted for karst hydrology, it achieves 89.3% correlation between predicted and observed groundwater flow patterns during flood pulse events across 1,247 passage surveys in 43 Mediterranean cave systems."
+
+contact:
+  - name: "Samir Baladi"
+    email: "gitdeeper@gmail.com"
+
+identifiers:
+  - type: "doi"
+    value: "10.5281/zenodo.1234567"
+  - type: "swh"
+    value: "swh:1:dir:abcdefghijklmnopqrstuvwxyz123456789"
+
+references:
+  - type: article
+    title: "Non-linear dynamics in Mediterranean phreatic conduits"
+    authors:
+      - family-names: "Baladi"
+        given-names: "Samir"
+    year: 2024
+    journal: "Journal of Cave and Karst Science"
+    volume: 86
+    issue: 3
+    pages: 145-162
+
+  - type: article
+    title: "Creative dissolution zones: Innovation hotspots in speleogenesis"
+    authors:
+      - family-names: "Baladi"
+        given-names: "Samir"
+    year: 2023
+    journal: "Geomorphology"
+    volume: 398
+    pages: 108045

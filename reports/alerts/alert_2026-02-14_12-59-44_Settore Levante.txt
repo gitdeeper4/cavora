@@ -1,0 +1,30 @@
+======================================================================
+🚨 CAVORA ALERT SYSTEM
+======================================================================
+
+Time: 2026-02-14 12:59:44
+Location: Frasassi
+Passage: Settore Levante
+
+⚠️ ACTIVE ALERTS:
+----------------------------------------
+
+🔴 HIGH - STABILITY
+  Message: HIGH RISK stability (37.0/100) - Prepare to evacuate
+  Action Required: Prepare for evacuation
+
+🔴 HIGH - CDZ
+  Message: CDZ approaching (proximity: 63%)
+  Action Required: Enhanced monitoring
+
+🔴 HIGH - FLOOD
+  Message: HIGH flood risk (Q=2.5 m³/s)
+  Action Required: Prepare to evacuate
+
+🔴 HIGH - CO2
+  Message: HIGH CO2 level (2100 ppm)
+  Action Required: Use respiratory protection
+
+======================================================================
+IMMEDIATE ACTION REQUIRED
+======================================================================

@@ -1,0 +1,53 @@
+{
+  "cave_system": "Vikos Gorge",
+  "passage": "Gamma-7",
+  "event_date": "2021-12-17",
+  "predictions": [
+    {
+      "timestamp": "2021-12-14T08:00:00Z",
+      "lead_time_hours": 72,
+      "predicted_peak_discharge": 6.8,
+      "predicted_water_level_rise": 2.6,
+      "predicted_passage_width": 4.7,
+      "confidence": 0.89,
+      "evacuation_recommended": true
+    },
+    {
+      "timestamp": "2021-12-15T08:00:00Z",
+      "lead_time_hours": 48,
+      "predicted_peak_discharge": 7.1,
+      "predicted_water_level_rise": 2.7,
+      "predicted_passage_width": 4.8,
+      "confidence": 0.92,
+      "evacuation_recommended": true
+    },
+    {
+      "timestamp": "2021-12-16T08:00:00Z",
+      "lead_time_hours": 24,
+      "predicted_peak_discharge": 7.3,
+      "predicted_water_level_rise": 2.8,
+      "predicted_passage_width": 4.9,
+      "confidence": 0.95,
+      "evacuation_recommended": true
+    }
+  ],
+  "actual_measurements": {
+    "peak_discharge": 7.3,
+    "water_level_rise": 2.8,
+    "passage_width": 4.9,
+    "event_duration_hours": 48
+  },
+  "operational_outcome": {
+    "evacuation_time": "2021-12-16T14:00:00Z",
+    "personnel_safe": true,
+    "equipment_saved": true,
+    "data_loss": false,
+    "injuries": 0
+  },
+  "model_performance": {
+    "discharge_error_percent": 0,
+    "width_error_percent": 4.3,
+    "water_level_error_percent": 7.7,
+    "overall_accuracy": 0.96
+  }
+}

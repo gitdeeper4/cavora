@@ -1,0 +1,119 @@
+# CAVORA GitLab CI/CD Pipeline
+
+stages:
+  - test
+  - build
+  - deploy
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+  DOCKER_IMAGE: $CI_REGISTRY_IMAGE:$CI_COMMIT_SHORT_SHA
+
+cache:
+  paths:
+    - .cache/pip
+    - .venv/
+
+before_script:
+  - python -V
+  - pip install --upgrade pip
+
+# Test stage
+test:
+  stage: test
+  image: python:3.9-slim
+  script:
+    - pip install -r requirements.txt
+    - pip install pytest pytest-cov
+    - pytest tests/ --cov=cavora --cov-report=term
+  coverage: '/TOTAL.*\s+(\d+%)/'
+  artifacts:
+    paths:
+      - coverage.xml
+    reports:
+      coverage_report:
+        coverage_format: cobertura
+        path: coverage.xml
+
+# Lint stage
+lint:
+  stage: test
+  image: python:3.9-slim
+  script:
+    - pip install flake8 black mypy
+    - flake8 cavora/ --max-line-length=100
+    - black --check cavora/
+    - mypy cavora/ --ignore-missing-imports
+  allow_failure: true
+
+# Build Python package
+build-package:
+  stage: build
+  image: python:3.9-slim
+  script:
+    - pip install build twine
+    - python -m build
+    - twine check dist/*
+  artifacts:
+    paths:
+      - dist/
+    expire_in: 1 week
+
+# Build Docker image
+build-docker:
+  stage: build
+  image: docker:latest
+  services:
+    - docker:dind
+  script:
+    - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
+    - docker build -t $DOCKER_IMAGE .
+    - docker tag $DOCKER_IMAGE $CI_REGISTRY_IMAGE:latest
+    - docker push $DOCKER_IMAGE
+    - docker push $CI_REGISTRY_IMAGE:latest
+  only:
+    - main
+    - tags
+
+# Deploy to PyPI
+deploy-pypi:
+  stage: deploy
+  image: python:3.9-slim
+  script:
+    - pip install twine
+    - python -m build
+    - twine upload dist/*
+  only:
+    - tags
+  when: manual
+
+# Deploy documentation
+pages:
+  stage: deploy
+  image: python:3.9-slim
+  script:
+    - pip install -r requirements.txt
+    - pip install sphinx sphinx-rtd-theme
+    - cd docs
+    - make html
+    - mv build/html ../public
+  artifacts:
+    paths:
+      - public
+  only:
+    - main
+  when: manual
+
+# Security scan
+security:
+  stage: test
+  image: python:3.9-slim
+  script:
+    - pip install bandit safety
+    - bandit -r cavora/ -f json -o bandit-report.json
+    - safety check -r requirements.txt --json > safety-report.json
+  artifacts:
+    paths:
+      - bandit-report.json
+      - safety-report.json
+  allow_failure: true

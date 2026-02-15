@@ -1,0 +1,65 @@
+================================================================================
+📊 CAVORA ENHANCED RISK ASSESSMENT REPORT
+================================================================================
+Timestamp: 2026-02-14T13:11:51.956394
+Passages Analyzed: 3
+
+📈 MAX RISK DOMINANCE INDEX (MRDI)
+--------------------------------------------------
+MRDI Score: 55.5/100
+Worst-Passage Weighted: 55.0/100
+Simple Average: 69.0/100
+Dominant Passage: Settore Levante
+Dominant Risk: 37.0/100
+
+🚨 ACTIVE ALERTS
+--------------------------------------------------
+🔴 Settore Levante: HIGH_RISK [IMMEDIATE]
+   Reason: CDZ=63% + Q=2.5/CO2=2100
+   Action: Prepare evacuation immediately
+
+📋 DETAILED PASSAGE ANALYSIS
+--------------------------------------------------
+
+--- Gamma-7 ---
+Location: Vikos Gorge
+Status: 🟢 STABLE
+  V: 2.80 m
+  L: 3.20 m
+  F: 0.087 mm
+  Q: 0.15 m³/s
+  CO2: 850 ppm
+  CDZ: 9.0%
+  Stability: 91.0/100
+
+--- Settore Levante ---
+Location: Frasassi
+Status: 🔴 HIGH_RISK
+  V: 4.20 m
+  L: 4.90 m
+  F: 0.082 mm
+  Q: 2.50 m³/s
+  CO2: 2100 ppm
+  CDZ: 63.0%
+  Stability: 37.0/100
+  ⚠️ Alert: CDZ=63% + Q=2.5/CO2=2100
+
+--- Principal ---
+Location: Ojo Guareña
+Status: 🟢 STABLE
+  V: 2.40 m
+  L: 3.10 m
+  F: 0.098 mm
+  Q: 0.10 m³/s
+  CO2: 700 ppm
+  CDZ: 21.0%
+  Stability: 79.0/100
+
+✅ SYSTEM RECOMMENDATIONS
+--------------------------------------------------
+• IMMEDIATE: Immediate action required for high-risk passages
+  → Follow evacuation protocols for affected areas
+
+================================================================================
+END OF REPORT
+================================================================================

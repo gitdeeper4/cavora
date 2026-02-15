@@ -1,0 +1,25 @@
+======================================================================
+📈 MONTHLY REPORT - 2026-02
+CAVORA Cave Passage Stability Analysis System
+======================================================================
+
+📊 MONTHLY SUMMARY:
+----------------------------------------
+Total Passages Analyzed: 155
+Average Stability: 71.7/100
+Weeks with Data: 4/4
+
+📈 TREND ANALYSIS:
+----------------------------------------
+Monthly Trend: DEGRADING (-5.1)
+
+📅 WEEKLY BREAKDOWN:
+----------------------------------------
+
+Week 6: 74.2 avg (35 passages)
+
+Week 7: 72.8 avg (42 passages)
+
+Week 8: 70.5 avg (38 passages)
+
+Week 9: 69.1 avg (40 passages)

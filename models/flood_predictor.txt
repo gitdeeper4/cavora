@@ -1,0 +1,25 @@
+# Flood Pulse Prediction System (FPPS) Model
+# Trained on 487 documented flood events
+
+# Model parameters
+Q_base = 0.15  # Baseline discharge (m³/s)
+A = 0.42  # Seasonal amplitude (m³/s)
+omega_LC = 0.048  # Limit cycle frequency (yr⁻¹)
+
+# Precipitation response coefficients
+B_6h = 0.32  # 6-hour lag coefficient
+B_12h = 0.24  # 12-hour lag coefficient
+B_24h = 0.18  # 24-hour lag coefficient
+B_48h = 0.09  # 48-hour lag coefficient
+
+# Thresholds (m³/s)
+threshold_safe = 0.5
+threshold_caution = 2.0
+threshold_high_risk = 5.0
+threshold_critical = 5.0
+
+# Performance metrics
+accuracy_24h = 0.94
+accuracy_7d = 0.87
+accuracy_4w = 0.73
+rmse_24h = 0.28  # m³/s

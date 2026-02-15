@@ -1,0 +1,19 @@
+{
+  "name": "cavora-api",
+  "version": "1.0.0",
+  "description": "CAVORA Netlify Functions for cave passage data",
+  "main": "index.js",
+  "scripts": {
+    "start": "netlify dev",
+    "build": "echo 'No build required'"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  },
+  "keywords": ["cave", "karst", "speleology", "netlify"],
+  "author": "Samir Baladi",
+  "license": "MIT"
+}

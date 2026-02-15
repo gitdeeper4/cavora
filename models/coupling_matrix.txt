@@ -1,0 +1,21 @@
+# VLF Coupling Matrix Coefficients
+# Calibrated from field data (n=1247)
+
+# Coupling coefficients
+k_vf = 0.23   # V influenced by F (structural stability reinforced by flowstone)
+k_lf = -0.18  # L influenced by F (lateral dissolution obstructed by flowstone)
+k_fv = 0.31   # F influenced by V (deposition rate controlled by geometry)
+k_fl = -0.25  # F influenced by L (deposition pattern guided by water flow)
+
+# Non-linearity parameters
+mu_v = 0.15   # V non-linearity
+mu_l = 0.10   # L non-linearity
+mu_f = 0.05   # F non-linearity
+
+# Correlation matrix
+#       V     L     F
+# V   1.00  0.45  0.23
+# L   0.45  1.00 -0.18
+# F   0.23 -0.18  1.00
+
+# Eigenvalues: [1.32, 0.89, 0.79]

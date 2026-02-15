@@ -1,0 +1,39 @@
+[run]
+source = cavora
+omit = 
+    */tests/*
+    */test_*.py
+    */__init__.py
+    cavora/_version.py
+    setup.py
+    conftest.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    if self.debug:
+    if __name__ == .__main__.:
+    raise AssertionError
+    raise NotImplementedError
+    if 0:
+    if False:
+    @abstractmethod
+    typing.cast
+    TYPE_CHECKING
+
+ignore_errors = True
+show_missing = True
+precision = 2
+
+[html]
+directory = coverage_html
+title = CAVORA Coverage Report
+
+[xml]
+output = coverage.xml
+
+[paths]
+source =
+    cavora/
+    */site-packages/cavora/
