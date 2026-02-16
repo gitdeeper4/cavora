@@ -357,7 +357,7 @@ docker run -p 8080:8080 gitdeeper4/cavora:latest
 - **GitLab (Primary):** [gitlab.com/gitdeeper4/cavora](https://gitlab.com/gitdeeper4/cavora)
 - **GitHub (Mirror):** [github.com/gitdeeper4/cavora](https://github.com/gitdeeper4/cavora)
 - **Codeberg (Mirror):** [codeberg.org/gitdeeper4/cavora](https://codeberg.org/gitdeeper4/cavora)
-- **Bitbucket (Mirror):** [bitbucket.org/gitdeeper4/cavora](https://bitbucket.org/gitdeeper7/cavora)
+- **Bitbucket (Mirror):** [bitbucket.org/gitdeeper7/cavora](https://bitbucket.org/gitdeeper7/cavora)
 
 ---
 
