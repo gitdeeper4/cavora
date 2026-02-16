@@ -285,8 +285,8 @@ Full license text: https://creativecommons.org/licenses/by/4.0/
 
 ## 👤 Author
 
-**Samir Baladi**  
-*Speleological Field Researcher | Karst Systems Analyst*
+**Samir Baladi**
+**Interdisciplinary AI Researcher | Speleological Field Researcher | Karst Systems Analyst*
 
 - **Email:** gitdeeper@gmail.com
 - **ORCID:** [0009-0003-8903-0029](https://orcid.org/0009-0003-8903-0029)
